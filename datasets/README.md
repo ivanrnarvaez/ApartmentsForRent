@@ -1,0 +1,11 @@
+## Datasets
+- Apartment for Rent Classified [Dataset]. (2019). UCI Machine Learning Repository. https://doi.org/10.24432/C5X623.
+- ArcGIS. (09/01/2025). Geo-platform. Retrieved from Geo-platform: https://hifld-geoplatform.hub.arcgis.com/datasets/geoplatform::hospitals-1/explore?layer=0&location=38.889162%2C-77.036234%2C11.20
+- ArcGIS. (09/01/2025). Geo-platform. Retrieved from Geo-platform: https://hifld-geoplatform.hub.arcgis.com/datasets/87376bdb0cb3490cbda39935626f6604_0/explore?location=38.791132%2C-76.963308%2C10.38
+- Census.gov. (09/01/2025). Cartographic Boundary Files. Retrieved from Census.gov: https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
+- Census.gov. (09/01/2025). Census.gov. Retrieved from Cartographic Boundary Files - Shapefile: https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html
+- GADM. (09/01/2025). Download GADM data (version 3.6). Retrieved from Download GADM data (version 3.6): https://gadm.org/download_country_v3.html
+- OpenDataSoft. (09/01/2025). Data Hub. Retrieved from US Zip Codes Points - United States of America: https://data.opendatasoft.com/explore/dataset/georef-united-states-of-america-zc-point%40public/table/?flg=en-us&sort=zip_code
+- Simple Maps. (09/01/2025). United States Cities Database. Retrieved from United States Cities Database: https://simplemaps.com/data/us-cities
+- spaCy. (08/01/2025). Hugging Face. Retrieved from Hugging Face: https://huggingface.co/spacy/en_core_web_sm
+- Transportation.gov. (09/01/2025). National Transit Map Stops. Retrieved from National Transit Map Stops: https://geodata.bts.gov/datasets/usdot::national-transit-map-stops/explore?location=38.922983%2C-77.035165%2C12.95

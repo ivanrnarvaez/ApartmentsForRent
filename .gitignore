@@ -1,0 +1,32 @@
+# Ignore all files in /datasets but keep readme
+datasets/*
+!datasets/README.md
+# Ignore only CSV files
+*.csv
+
+# Ignore Excel files in any folder
+*.xlsx
+
+# Ignore any temp files
+*.tmp
+
+# Ignore any parquet files
+*.parquet
+
+# Ignore any pickle file
+*.pkl
+
+# Ignore any joblib file
+*.joblib
+
+# Ignore any Log file
+*.log
+
+# Ignore any Zip file
+*.zip
+
+# Ignore any Zip file
+*.html
+
+.vscode
+catboost_info
