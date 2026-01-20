@@ -21,37 +21,10 @@ The workflow covers **exploratory data analysis (EDA), feature engineering, mode
 │   └── launch.json
 ├── datasets
 │   ├── frequencyTables
-│   │   ├── freq_table_source.parquet
-│   │   ├── freq_table_unit_type.parquet
-│   │   └── zip_city_state.parquet
+│   │   ├── <generated parquet files>
 │   ├── preprocessedDatasets
-│   │   ├── 01_eda_results.parquet
-│   │   ├── 02_preprocessing_results.parquet
-│   │   └── 03_feature_engineering_results.parquet
-│   ├── .DS_Store
-│   ├── apartments_for_rent_classified_100K.csv
-│   ├── cb_2018_us_ua10_500k.zip
-│   ├── cb_2018_us_zcta510_500k.zip
-│   ├── cb_2024_us_all_20m.gpkg
-│   ├── county_coropleta.geojson
-│   ├── gadm41_USA_2.json
-│   ├── geo_data.csv
-│   ├── georef-united-states-of-america-zc-point@public.csv
-│   ├── Hospitals_gdb_771050112109123987.csv
-│   ├── hospitals_points.geoparquet
-│   ├── map.html
-│   ├── map_cities.html
+│   │   ├── <generated parquet files>
 │   ├── README.md
-│   ├── uscities.csv
-│   ├── X_train.csv
-│   ├── X_train.parquet
-│   ├── y_train.csv
-│   └── zip_data.geoparquet
-├── doc
-│   ├── 01.API_call.png
-│   ├── 02.API_details.png
-│   ├── 03.Payload.png
-│   └── 04.Response.png
 ├── env_setup
 │   ├── .DS_Store
 │   ├── pycaret311.txt
@@ -60,13 +33,7 @@ The workflow covers **exploratory data analysis (EDA), feature engineering, mode
 │   └── tfm-locked.yml
 ├── Notebooks
 │   ├── catboost_info
-│   │   ├── learn
-│   │   ├── test
-│   │   ├── tmp
-│   │   ├── catboost_training.json
-│   │   ├── learn_error.tsv
-│   │   ├── test_error.tsv
-│   │   └── time_left.tsv
+│   │   ├── <internal files for catboost library>
 │   ├── joblib
 │   │   ├── mlb_encoders.joblib
 │   │   ├── ohe.joblib
@@ -74,7 +41,6 @@ The workflow covers **exploratory data analysis (EDA), feature engineering, mode
 │   │   └── rf_full_pipeline.joblib
 │   ├── web
 │   │   └── Form.html
-│   ├── .DS_Store
 │   ├── 01_eda.ipynb
 │   ├── 02_preprocessing.ipynb
 │   ├── 03_feature_engineering.ipynb
@@ -111,6 +77,10 @@ Two datasets are available:
 - ~100,000 instances  
 
 The **100K dataset** was used for EDA, preprocessing, modeling, and training due to its higher completeness.
+<p align="center">
+  <img src="https://github.com/ivanrnarvaez/ApartmentsForRent/blob/main/doc/06.points_map.png" alt="Data points" width="600">
+</p>
+
 
 ### Dataset contents
 - Property characteristics (size, bedrooms, bathrooms, amenities, etc.)
@@ -137,6 +107,14 @@ The **100K dataset** was used for EDA, preprocessing, modeling, and training due
 - Simple Maps. (09/01/2025). United States Cities Database. Retrieved from United States Cities Database: https://simplemaps.com/data/us-cities
 - spaCy. (08/01/2025). Hugging Face. Retrieved from Hugging Face: https://huggingface.co/spacy/en_core_web_sm
 - Transportation.gov. (09/01/2025). National Transit Map Stops. Retrieved from National Transit Map Stops: https://geodata.bts.gov/datasets/usdot::national-transit-map-stops/explore?location=38.922983%2C-77.035165%2C12.95
+
+<p align="center">
+  <img src="https://github.com/ivanrnarvaez/ApartmentsForRent/blob/main/doc/05.cities_map" alt="City map" width="600">
+</p>
+
+<p align="center">
+  <img src="https://github.com/ivanrnarvaez/ApartmentsForRent/blob/main/doc/07.Zip_city.png" alt="Zip areas" width="600">
+</p>
 
 ---
 
@@ -221,6 +199,19 @@ Model selection was based on cross-validation and performance metrics.
 - Flask
 - REST API
 - HTML / CSS (basic frontend)
+
+<p align="center">
+  <img src="https://github.com/ivanrnarvaez/ApartmentsForRent/blob/main/doc/01.API_call.png" alt="API call" width="600">
+</p>
+<p align="center">
+  <img src="https://github.com/ivanrnarvaez/ApartmentsForRent/blob/main/doc/02.API_details.png" alt="API details" width="600">
+</p>
+<p align="center">
+  <img src="https://github.com/ivanrnarvaez/ApartmentsForRent/blob/main/doc/03.Payload.png" alt="Client payload" width="600">
+</p>
+<p align="center">
+  <img src="https://github.com/ivanrnarvaez/ApartmentsForRent/blob/main/doc/04.Response.png" alt="API response" width="600">
+</p>
 
 ---
 
